@@ -1,0 +1,12 @@
+# Python environment and cache
+__pycache__/
+.venv/
+*.pyc
+
+# Terraform state (Contains sensitive info)
+*.tfstate
+*.tfstate.backup
+.terraform/
+
+# Local state files
+.dr_failover_state.json
